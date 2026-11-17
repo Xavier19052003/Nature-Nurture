@@ -108,6 +108,13 @@ export function AboutPage() {
 
       <section className="about-restored-manufacturing" aria-label="Manufacturing environment"><div data-stevia-reveal><OptimizedImage src={aboutImage('manufacturing-facility')} alt="Stainless-steel processing tanks and pipework, illustrating manufacturing capability" sizes="100vw" width={2172} height={724} loading="lazy" /></div></section>
 
+      <section className="about-design-section about-stage-three" aria-labelledby="about-stage-three-heading">
+        <div className="container about-stage-three__layout" data-stevia-reveal>
+          <h2 id="about-stage-three-heading">Rainmaker is a manufacturer of baby formula.</h2>
+          <OptimizedImage src={`${import.meta.env.BASE_URL}about/stage-3-growing-up-formula.webp`} alt="Front packaging artwork for Nature’s Nurture Stage 3 Growing-Up Formula" width={851} height={1106} loading="lazy" />
+        </div>
+      </section>
+
       <section className="about-design-band about-design-accessibility" aria-labelledby="about-accessibility-heading">
         <OptimizedImage className="about-design-band__image" src={aboutImage('ethical-sourcing')} alt="" aria-hidden="true" width={2172} height={724} loading="lazy" />
         <div className="container about-design-band__layout">

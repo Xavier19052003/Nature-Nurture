@@ -4507,3 +4507,50 @@ img[src*="/products/sublingual/"] { object-fit: contain; }
 .about-restored-manufacturing { margin:0; }
 .about-restored-manufacturing img { display:block; width:100%; height:auto; aspect-ratio:3/1; object-fit:cover; object-position:center; }
 @media(max-width:700px) { .about-restored-manufacturing img { aspect-ratio:2/1; } }
+
+/* A full-width backdrop ties the compact feature to the surrounding About sections. */
+@media (min-width: 601px) {
+  .about-stage-three {
+    background: radial-gradient(ellipse at 0% 45%, rgba(168,184,155,0.26), transparent 70%),
+      linear-gradient(110deg, var(--color-ivory), var(--color-section-soft));
+  }
+  .about-stage-three > .about-stage-three__layout {
+    box-shadow: var(--shadow-soft);
+  }
+}
+
+/* Keep the short statement and the supplied artwork in one compact panel. */
+.about-stage-three > .about-stage-three__layout {
+  display: grid;
+  grid-template-columns: minmax(0, 330px) minmax(0, 260px);
+  align-items: center;
+  justify-content: center;
+  gap: clamp(1.25rem, 3.5vw, 2.5rem);
+  max-width: 780px;
+  width: calc(100% - 2 * var(--content-gutter));
+  padding: clamp(1.5rem, 4vw, 2.75rem);
+  background: linear-gradient(125deg, rgba(168,184,155,0.24), rgba(255,253,247,0.65));
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-feature);
+}
+.about-stage-three__layout h2 {
+  max-width: 16ch;
+  margin: 0;
+  color: var(--color-deep-forest);
+  font: 400 clamp(2rem, 3.9vw, 3rem)/1.12 var(--font-display);
+  text-wrap: balance;
+}
+.about-stage-three__layout h2::before {
+  content: '';
+  display: block;
+  width: 2.75rem;
+  height: 2px;
+  margin-bottom: 1rem;
+  background: var(--color-sage);
+}
+.about-stage-three__layout img { display: block; width: 100%; max-width: 248px; height: auto; justify-self: center; border-radius: var(--radius-image); }
+@media (max-width: 600px) {
+  .about-stage-three > .about-stage-three__layout { grid-template-columns: minmax(0, 1fr); justify-items: center; text-align: center; }
+  .about-stage-three__layout h2 { max-width: 15ch; }
+  .about-stage-three__layout h2::before { margin-inline: auto; }
+}
