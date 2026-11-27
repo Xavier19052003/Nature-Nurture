@@ -70,5 +70,6 @@ export function SublingualProduct({ product }: { product: Product }) {
     <section className="stevia-section stevia-section--white stevia-related" aria-labelledby="sublingual-related"><div className="container"><p className="eyebrow">Four Products. One Thoughtful Format.</p><h2 id="sublingual-related">Explore the Sublingual Range</h2><div className="stevia-related__grid">{sublingualProducts.filter((item) => item.slug !== product.slug).map((item) => <div className="sublingual-related-card" key={item.slug} data-stevia-reveal><ProductCard product={item} /></div>)}</div></div></section>
 
 
+    <section className="stevia-section"><div className="container"><h2>Interested in this product?</h2><p>Contact us for product information, retail and wholesale enquiries.</p><Link to="/contact" className="button button--primary">Enquire about this product</Link></div></section>
   </main>
 }

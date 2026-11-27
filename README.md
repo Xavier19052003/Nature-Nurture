@@ -1,6 +1,6 @@
 # Nature's Nurture
 
-Premium editorial brand website and product catalogue foundation for Nature's Nurture, operated by Rainmaker FMCG.
+Brand website and product catalogue for Nature's Nurture, operated by Rainmaker FMCG.
 
 ## Technology
 
@@ -39,7 +39,7 @@ npm run preview
 
 ## Product data and assets
 
-Product data is intentionally empty until the supplied client profiles are available. Add only verified information to `src/data/products.ts`, with a `source` reference for traceability. Store approved product imagery under `public/images/products` and reference it with a root-relative path. Do not fabricate packaging, claims, ingredients, sizes, certifications, or photography.
+The catalogue contains product information drawn from client materials. Add only verified information to `src/data/products.ts`, with a `source` reference for traceability. Store approved product imagery under `public/images/products` and reference it with a root-relative path. Do not fabricate packaging, claims, ingredients, sizes, certifications, or photography.
 
 ## PDF asset ingestion
 
@@ -63,8 +63,8 @@ To review assets, open the contact sheets, use each filename and source page to 
 
 ## Routes
 
-The foundation reserves routes for `/`, `/products`, `/products/:slug`, `/brands`, `/brands/:slug`, `/about`, `/retailers`, and `/contact`, plus a catch-all 404 state. Route content will be built after approved source material is available.
+The site includes routes for `/`, `/products`, `/products/:slug`, `/brands`, `/brands/:slug`, `/about`, `/retailers`, and `/contact`, plus a catch-all 404 state.
 
 ## Deployment
 
-The Vite output in `dist` can be deployed to any static host configured to fall back to `index.html` for client-side routes. Configure the production canonical origin and metadata strategy when the deployment domain is confirmed.
+The current canonical URLs use `https://xavier19052003.github.io/Nature-Nurture/`, with the route updated by the client application. Update the canonical URL in `index.html` and the base in `src/App.tsx` if the production domain changes. The site uses a client-rendered shell and GitHub Pages serves `404.html` for direct deep links; production SEO for individual pages should be checked with search-engine tools, as crawlers may receive an HTTP 404 or the shell before JavaScript runs.

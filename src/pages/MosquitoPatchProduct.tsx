@@ -133,6 +133,7 @@ export function MosquitoPatchProduct({ product, variant }: { product: Product; v
         </div>
       </section>
 
-    </main>
+      <section className="stevia-section"><div className="container"><h2>Interested in this product?</h2><p>Contact us for product information, retail and wholesale enquiries.</p><Link to="/contact" className="button button--primary">Enquire about this product</Link></div></section>
+  </main>
   )
 }

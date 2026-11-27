@@ -49,6 +49,12 @@ function ScrollToTop({ location }: { location: Location }) {
 
 function RouteContent() {
   const requested = useLocation()
+  useLayoutEffect(() => {
+    const canonical = document.querySelector<HTMLLinkElement>('link[rel=canonical]')
+    if (!canonical) return
+    const base = 'https://xavier19052003.github.io/Nature-Nurture/'
+    canonical.href = new URL(requested.pathname.replace(/^\/+/, ''), base).href
+  }, [requested.pathname])
   const [displayed, setDisplayed] = useState(requested)
   const scope = useRef<HTMLDivElement>(null)
   const exiting = requested.pathname !== displayed.pathname

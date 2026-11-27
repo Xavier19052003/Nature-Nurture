@@ -24,7 +24,7 @@ const companyFacts = [
   { label: 'Markets Served', value: 'South Africa, SADC, Africa' },
   { label: 'Distribution Channels', value: 'Retail, Pharmacy, Wholesale, E-Commerce, Export' },
   { label: 'Business Model', value: 'B2B, Retail, Export, Private Label, Co-Manufacturing' },
-  { label: 'Export Capability', value: 'SADC, East Africa, West Africa, International Trade-Ready' },
+  { label: 'Export Capability', value: 'SADC, East Africa, West Africa, Global / International Trade-Ready' },
 ]
 
 const foundations = [
@@ -37,7 +37,7 @@ const foundations = [
 ]
 
 const manufacturing = [
-  { title: 'GMP & HACCP', text: 'Manufacturing operates in alignment with Good Manufacturing Practice and HACCP protocols.', icon: ShieldCheck },
+  { title: 'GMP, HACCP & ISO', text: 'All products are certified to GMP, HACCP and ISO standards.', icon: ShieldCheck },
   { title: 'Batch Traceability', text: 'End-to-end systems support accountability from raw material intake to dispatch.', icon: ClipboardCheck },
   { title: 'Third-Party Testing', text: 'Independent microbiological and safety testing supports market release.', icon: FlaskConical },
   { title: 'Export Readiness', text: 'Production documentation is aligned with international regulatory and import requirements.', icon: Globe2 },
@@ -52,7 +52,7 @@ const tradeCapabilities = [
   { title: 'Export', text: 'SADC, East Africa, West Africa and international trade readiness', icon: Globe2 },
 ]
 
-const compliance = ['GMP-Compliant', 'HACCP', 'SAHPRA-Aligned', 'Codex-Compliant', 'ISO-Aligned']
+const compliance = ['GMP Certified', 'HACCP Certified', 'SAHPRA-Aligned', 'Codex-Compliant', 'ISO Certified']
 
 export function Home() {
   return (

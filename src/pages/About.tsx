@@ -61,7 +61,7 @@ export function AboutPage() {
             <h2 className="about-design-label" id="about-brands-heading">One Platform. Purposeful Brands.</h2>
             <p className="about-design-brands__intro">Rainmaker FMCG is the wider platform behind product development, manufacturing and co-manufacturing, distribution and commercial growth.</p>
             <div className="about-design-brands__cards">
-              <article><OptimizedImage className="about-design-brand-logo" src={`${import.meta.env.BASE_URL}branding/natures-nurture-logo.png`} alt="Nature’s Nurture logo" width={2048} height={2064} loading="lazy" decoding="async" /><h3>Nature’s Nurture</h3><p>A multi-category wellness, nutrition and everyday-care brand developed around practical consumer needs and accessible everyday wellness.</p></article>
+              <article><OptimizedImage className="about-design-brand-logo" src={`${import.meta.env.BASE_URL}branding/natures-nurture-logo.png`} alt="Nature’s Nurture logo" width={2048} height={2064} loading="lazy" decoding="async" /><h3>Nature’s Nurture<sup>®</sup></h3><p>A multi-category wellness, nutrition and everyday-care brand developed around practical consumer needs and accessible everyday wellness.</p></article>
               <article><OptimizedImage className="about-design-brand-logo" src={`${import.meta.env.BASE_URL}branding/zingo-logo-384.webp`} alt="Zingo logo" width={384} height={288} loading="lazy" decoding="async" /><h3>Zingo</h3><p>A distinct Energy &amp; Hydration proposition within the wider Rainmaker FMCG portfolio, centred on convenient powdered refreshment.</p></article>
             </div>
           </div>
@@ -111,7 +111,7 @@ export function AboutPage() {
       <section className="about-design-section about-stage-three" aria-labelledby="about-stage-three-heading">
         <div className="container about-stage-three__layout" data-stevia-reveal>
           <h2 id="about-stage-three-heading">Rainmaker is a manufacturer of baby formula.</h2>
-          <OptimizedImage src={`${import.meta.env.BASE_URL}about/stage-3-growing-up-formula.webp`} alt="Front packaging artwork for Nature’s Nurture Stage 3 Growing-Up Formula" width={851} height={1106} loading="lazy" />
+          <OptimizedImage src={`${import.meta.env.BASE_URL}about/stage-3-growing-up-formula-2026.webp`} alt="Front packaging artwork for Nature’s Nurture Stage 3 Growing-Up Formula" width={851} height={1106} loading="lazy" />
         </div>
       </section>
 

@@ -72,6 +72,7 @@ export function ProductDetailPage() {
 
           <div className="product-detail__actions">
 
+            <Link to="/contact" className="button button--primary">Enquire about this product</Link>
             <Link to="/products" className="inline-link inline-link--dark">Back to catalogue <ArrowRight size={16} /></Link>
           </div>
 

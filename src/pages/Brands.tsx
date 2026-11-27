@@ -28,15 +28,15 @@ const regulatoryAccreditations = [
 ]
 
 const frameworks = [
-  { label: 'GMP-Compliant', icon: ShieldCheck },
-  { label: 'HACCP', icon: ClipboardCheck },
-  { label: 'ISO-Aligned', icon: Globe2 },
+  { label: 'GMP Certified', icon: ShieldCheck },
+  { label: 'HACCP Certified', icon: ClipboardCheck },
+  { label: 'ISO Certified', icon: Globe2 },
   { label: 'SAHPRA-Aligned', icon: FileCheck2 },
   { label: 'Codex-Compliant', icon: PackageCheck },
 ]
 
 const manufacturing = [
-  { title: 'GMP & HACCP', text: 'Manufacturing operates in alignment with Good Manufacturing Practice and HACCP protocols.', icon: Factory },
+  { title: 'GMP, HACCP & ISO', text: 'All products are certified to GMP, HACCP and ISO standards.', icon: Factory },
   { title: 'Batch Traceability', text: 'Complete traceability supports transparency across the supply chain, from raw material intake through to finished product dispatch.', icon: ClipboardCheck },
   { title: 'Third-Party Testing', text: 'Independent microbiological and safety testing supports market release.', icon: FlaskConical },
   { title: 'Export Readiness', text: 'Production and documentation are aligned with international regulatory and import requirements.', icon: Globe2 },
@@ -75,7 +75,7 @@ export function CertificationsPage() {
           <div className="quality-heading">
             <p className="eyebrow eyebrow--dark">Globally recognized</p>
             <h2 id="product-accreditations-heading">Product Accreditations</h2>
-            <p>Our products have the following accreditations, <strong>where relevant</strong>:</p>
+            <p>All products are GMP, HACCP and ISO certified. Other accreditations apply where relevant:</p>
           </div>
           <div className="quality-logo-grid">
             {productAccreditations.map(({ name, image }) => (
@@ -85,7 +85,7 @@ export function CertificationsPage() {
               </figure>
             ))}
           </div>
-          <details className="quality-certificate-details"><summary>NIHT Halaal certification — Listed cereals</summary><p>National Independent Halaal Trust · Certificate H786/NR 1377 · Certificate holder: Rainmaker FMCG.</p><p>Applicable cereal scope: Receiving, Storage, Processing, Packaging, Storage and Dispatch. Product category: CIV – Processing of ambient stable products. Standard: NIHT HAP Manufacturing. Exclusions: None.</p><p>Initial certification and issue date: 20 October 2026. Valid to 28 February 2027. Revision: 0.</p><p>Certified formats listed: Cereal – Strawberry (NN-03), Pineapple (NN-04), Chocolate (NN-05), Banana (NN-06) and Custard (NN-07), 500g each. Certification applies to these listed products and formats.</p></details>
+          <details className="quality-certificate-details"><summary>NIHT Halaal certification — Listed cereals and formula</summary><p>National Independent Halaal Trust · Certificate H786/NR 1377 · Certificate holder: Rainmaker FMCG.</p><p>Scope: Receiving, Storage, Processing, Packaging, Storage and Dispatch of cereals and formula. Product category: CIV – Processing of ambient stable products. Standard: NIHT HAP Manufacturing. Exclusions: None.</p><p>Initial certification and issue date: 20 October 2026. Valid to 28 February 2027. Revision: 0.</p><p>Certified formats listed: Infant Formula – Starter (NN-01) and Follow On (NN-02), 400g each; Cereal – Strawberry (NN-03), Pineapple (NN-04), Chocolate (NN-05), Banana (NN-06) and Custard (NN-07), 500g each. Certification applies to these listed products and formats.</p></details>
         </div>
       </section>
 

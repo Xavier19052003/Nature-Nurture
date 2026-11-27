@@ -2,20 +2,20 @@ import { ArrowUpRight, Mail, MapPin, MessageCircle, Phone } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { contactDetails } from '../../data/contact'
 
-const productCategories = ['Sublingual sprays', 'Cereal & meal replacement', 'Zingo', 'Flies and Mosquito Patches', 'Natural ingredients']
+const productCategories = ['Sublingual Sprays', 'Cereal & Meal Replacement', 'Zingo', 'Flies And Mosquito Patches', 'Baby & Toddler Food Products']
 
 export function Footer() {
   return (
     <footer className="site-footer">
       <div className="container footer-shell">
         <div className="footer-branding">
-          <p className="wordmark wordmark--footer">• NATURE&apos;S NURTURE</p>
+          <p className="wordmark wordmark--footer">• NATURE&apos;S NURTURE<sup>®</sup></p>
           <p className="footer-copy">
             Nature&apos;s Nurture is a science-led wellness platform for family health, nutrition and trusted everyday essentials.
           </p>
           <div className="trust-row">
             <span>SAHPRA aligned</span>
-            <span>GMP-compliant</span>
+            <span>GMP certified</span>
             <span>Pan-Africa</span>
           </div>
         </div>
@@ -36,7 +36,7 @@ export function Footer() {
             <li><Link to="/certifications">Quality Standards</Link></li>
             <li><Link to="/retailers">Retailers</Link></li>
             <li><Link to="/contact">Contact</Link></li>
-            <li><a href="https://rainmakerfmcg.co.za/" target="_blank" rel="noopener noreferrer">Rainmaker FMCG</a></li>
+            <li><a href="https://rainmakerfmcg.co.za/" target="_blank" rel="noopener noreferrer">Rainmaker FMCG (Parent Company)</a></li>
           </ul>
         </div>
 
@@ -53,7 +53,7 @@ export function Footer() {
       <div className="container footer-bottom">
         <div className="footer-bottom__left">
           <span>© 2026 Nature&apos;s Nurture</span>
-          <Link to="/about">Compliance</Link>
+          <Link to="/certifications">Compliance</Link>
         </div>
         <Link to="/contact" className="inline-link inline-link--light">
           Get in touch <ArrowUpRight size={16} />
